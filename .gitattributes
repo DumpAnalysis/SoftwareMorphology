@@ -1,0 +1,10 @@
+# Preserve generated CSV fixtures exactly, including their line endings.
+*.csv -text
+# Preserve LF for reference text and scripts across Windows/WSL checkouts.
+*.txt text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.bin binary
+*.png binary
+LICENSE text eol=lf
