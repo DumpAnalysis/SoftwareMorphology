@@ -1,0 +1,39 @@
+(inspect) normal.bin: 48 bytes
+offset id next live value
+0000   1  0010  1    100
+0010   2  0020  1    200
+0020   3  NULL  1    300
+violations: 0
+(inspect) fault.bin: 48 bytes
+offset id next live value
+0000   1  0010  1    100
+0010   2  0020  0    200
+0020   3  NULL  1    300
+LIVE-TO-RELEASED: 1 -> 2
+violations: 1
+(inspect) fixed.bin: 48 bytes
+offset id next live value
+0000   1  0020  1    100
+0010   2  0020  0    200
+0020   3  NULL  1    300
+violations: 0
+(trace) 1 s bins; covered=1
+bins   01234567890123456
+raw    ..#..###.###..#..
+open   .....###.###.....
+close  ..#############..
+counts 00100444044400100
+open f 00000444044400000
+close f 00111444444411100
+white  0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+black  0 0 0 1 1 0 0 0 4 0 0 0 1 1 0 0 0
+gap candidate: [3, 4, 8, 12, 13]
+D1 reverse/forward: [1, 2] [2, 3]
+D2 interval profile: [8, 6, 6, 0]
+Ch18 erosion/opening: [2] [1, 2, 3]
+Ch18 clipped/padded closing: [0, 1, 2, 3, 7, 8, 9, 10] [1, 2, 3, 7, 8, 9]
+Ch37 two-unit bounds: [1] [1, 2]
+Ch37 missing fraction: 4/12; gap profile: [4, 3, 3, 0]
+Ch18 hit-or-miss: 243 three-valued masks checked
+32768 adjunction pairs; 512 relations; operator checks passed
+uncertain-relation bounds passed

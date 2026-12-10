@@ -1,0 +1,3 @@
+snapshot normal.bin: 48 bytes
+snapshot fault.bin: 48 bytes
+snapshot fixed.bin: 48 bytes
